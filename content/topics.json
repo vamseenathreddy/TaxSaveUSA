@@ -1564,7 +1564,8 @@
       ],
       "script": "A year when your income dips can be a golden opportunity. Maybe you changed jobs, took time off, or just retired before Social Security begins. In a low income year, you can convert money from a traditional IRA to a Roth IRA and pay tax at lower rates. For 2026, the 12 percent bracket goes up to about 50,400 dollars of taxable income for single filers, and 100,800 for married couples. Once the money is in the Roth, future growth and qualified withdrawals are tax free, and there are no required minimum distributions. Watch your total income, and talk to a tax professional.",
       "description": "Low-Income Year? That's The Best Time To Do A Roth Conversion\n\nGeneral education only, not personalized tax or financial advice. Source: IRS.gov (2026 tax brackets, Rev. Proc. 2025-32; Roth conversion rules). Consult a CPA or CFP for your specific situation.\n\n#rothconversion #retirement #taxplanning #wealth #IRS",
-      "used": false
+      "used": true,
+      "used_date": "2026-11-28"
     },
     {
       "slug": "no-tax-on-tips-who-qualifies",
