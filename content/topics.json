@@ -1582,7 +1582,8 @@
       ],
       "script": "If you earn tips, there is a big new deduction to know. For tax years 2025 through 2028, you can deduct up to 25,000 dollars of qualified tips from your taxable income. The deduction starts to phase out above 150,000 dollars of income, or 300,000 for joint filers. Your job has to be on the IRS list of occupations that customarily receive tips, and the tips must be reported on your W 2, 1099, or Form 4137. You need a Social Security number, and married couples must file jointly. Keep records of your tips, and check the IRS guidance at irs.gov.",
       "description": "Work For Tips? You May Deduct Up To $25,000 From 2025 Through 2028\n\nGeneral education only, not personalized tax or financial advice. Source: IRS.gov (One Big Beautiful Bill Act: deductions for working Americans and seniors). Consult a CPA or CFP for your specific situation.\n\n#notaxontips #tippedworkers #taxdeduction #taxtips2026 #IRS",
-      "used": false
+      "used": true,
+      "used_date": "2026-11-29"
     },
     {
       "slug": "senior-deduction-6000-who-qualifies",
