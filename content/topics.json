@@ -1618,7 +1618,8 @@
       ],
       "script": "Why does Social Security tax come out of every paycheck? You pay 6.2 percent of your wages, and your employer matches it. In 2026 it applies only to the first 184,500 dollars you earn, which is the wage base. Medicare takes another 1.45 percent with no cap. So someone earning 60,000 dollars pays 3,720 dollars into Social Security this year. Check your pay stub for the lines called OASDI and Medicare.",
       "description": "Social Security Tax Withholding: Why 6.2% Comes Out Of Your Check\n\nWhy does Social Security tax come out of every paycheck? You pay 6.2 percent of your wages, and your employer matches it. In 2026 it applies only to the first 184,500 dollars you earn, which is the wage base. Medicare takes another 1.45 percent with no cap. So someone earning 60,000 dollars pays 3,720 dollars into Social Security this year. Check your pay stub for the lines called OASDI and Medicare.\n\nGeneral education only, not personalized tax or financial advice. Source: SSA.gov and IRS.gov (2026 Social Security wage base 184,500). Consult a CPA or CFP for your specific situation.\n\n#socialsecuritytaxwithholding #taxtips #personalfinance #money #usa",
-      "used": false
+      "used": true,
+      "used_date": "2026-11-30"
     },
     {
       "slug": "demand-tax-on-savings-account-interest",
