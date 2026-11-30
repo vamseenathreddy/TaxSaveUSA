@@ -462,7 +462,8 @@
         "tax tips 2026"
       ],
       "playlist": "Tax Tips",
-      "used": false
+      "used": true,
+      "used_date": "2026-11-30"
     },
     {
       "slug": "retirement-tax-planning-roth-vs-traditional",
