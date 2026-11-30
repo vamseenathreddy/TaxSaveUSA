@@ -79,5 +79,14 @@
   "median_settled": 7.5,
   "median_short": 7.5,
   "median_long": null
+ },
+ {
+  "date": "2026-11-30",
+  "subs": 2,
+  "total_views": 2511,
+  "uploads_7d": 20,
+  "median_settled": 7.0,
+  "median_short": 7.0,
+  "median_long": null
  }
 ]
