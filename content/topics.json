@@ -1636,7 +1636,8 @@
       ],
       "script": "Yes, the interest on your savings account is taxable. The IRS treats it as ordinary income, the same as wages. Your bank sends a 1099 INT form when you earn 10 dollars or more, but you owe tax even if you never get the form. For example, 10,000 dollars at 4.5 percent earns 450 dollars, which costs about 99 dollars in tax if you are in the 22 percent bracket. Keep the interest in mind when you pick a high yield account.",
       "description": "Is Savings Account Interest Taxable? Yes, Here's How Much\n\nYes, the interest on your savings account is taxable. The IRS treats it as ordinary income, the same as wages. Your bank sends a 1099 INT form when you earn 10 dollars or more, but you owe tax even if you never get the form. For example, 10,000 dollars at 4.5 percent earns 450 dollars, which costs about 99 dollars in tax if you are in the 22 percent bracket. Keep the interest in mind when you pick a high yield account.\n\nGeneral education only, not personalized tax or financial advice. Source: IRS.gov Topic 403, Interest Received. Consult a CPA or CFP for your specific situation.\n\n#taxonsavingsaccountinterest #taxtips #personalfinance #money #usa",
-      "used": false
+      "used": true,
+      "used_date": "2026-12-01"
     },
     {
       "slug": "demand-tax-evasion-vs-tax-avoidance",
