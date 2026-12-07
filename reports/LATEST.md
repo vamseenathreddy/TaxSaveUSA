@@ -1,16 +1,16 @@
-# TaxSaveUSA weekly review, 2026-11-30
+# TaxSaveUSA weekly review, 2026-12-07
 
 ## Flags
-- REACH COLLAPSE: median views of 20 settled posts is 7
+- POSTING STALLED: no public upload in the last 2 days
 - NO SUBSCRIBER GROWTH since last week
 
 - subscribers 2 (+0 since last review)
-- total views 2511, uploads in the last 7 days 21
-- median views of settled posts: 7.0, Shorts 7.0, long videos None
+- total views 3246, uploads in the last 7 days 4
+- median views of settled posts: 61, Shorts 61, long videos None
 
-- best: 42 views (short), A Non-Working Spouse Can Still Have An IRA: Here's How #Shorts
-- best: 36 views (short), Your 401(k) Match Is An Instant 100% Return: Don't Skip It #Shorts
-- best: 34 views (short), Know The Estate Tax Exemption | Wealth Strategy #Shorts
-- weakest: 0 views (short), Spend Less Than You Earn | Money Tip #Shorts
-- weakest: 0 views (short), Open A Donor Advised Fund | Wealth Strategy #Shorts
-- weakest: 0 views (short), Build A Starter Emergency Fund | Money Tip #Shorts
+- best: 436 views (short), Social Security Raise 2027: 3.6% COLA, What You Get #Shorts
+- best: 135 views (short), Social Security Tax Withholding: Why 6.2% Comes Out Of Your Check #Sho
+- best: 88 views (short), Avoid Lifestyle Creep | Money Tip #Shorts
+- weakest: 0 views (short), The 24 Hour Rule | Money Tip #Shorts
+- weakest: 0 views (short), Self-Employed Tax Savings: Deductions Freelancers Miss
+- weakest: 2 views (short), Tax Evasion vs Tax Avoidance: The Legal Line Explained #Shorts
