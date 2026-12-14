@@ -5,6 +5,6 @@
 - NO SUBSCRIBER GROWTH since last week
 
 - subscribers 2 (+0 since last review)
-- total views 3294, uploads in the last 7 days 0
+- total views 3297, uploads in the last 7 days 0
 - median views of settled posts: None, Shorts None, long videos None
 
