@@ -473,8 +473,9 @@ def upcoming_candidates(now, horizon_days=None):
 
 # 2026-10-27: the channel gets under 10 views per Short; a new channel needs ONE clear subject. Until FOCUS_UNTIL only money
 # and upcoming-dates stories are picked (tax and money is the channel's niche).
+# 2026-12-14 weekly review: extended to the end of tax season; money and tax Shorts reached 40 to 440 views, the broad mix 2 to 7.
 FOCUS_CATEGORIES = {"money", "upcoming"}
-FOCUS_UNTIL = "2026-12-15"
+FOCUS_UNTIL = "2027-04-15"
 
 
 def focus_active(now=None):
