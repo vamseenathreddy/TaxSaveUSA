@@ -105,6 +105,34 @@
       "say": "January 15 is the last day to sign up for a Marketplace plan in most states for coverage that starts February 1.",
       "source": "Healthcare.gov",
       "link": "https://www.healthcare.gov"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "Martin Luther King Jr. Day",
+      "say": "A federal holiday. Banks and federal offices are closed and there is no mail delivery or stock trading.",
+      "source": "the U.S. Office of Personnel Management",
+      "link": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+    },
+    {
+      "date": "2027-02-01",
+      "title": "Employers must send W-2 and 1099 forms",
+      "say": "January 31 falls on a Sunday, so employers have until February 1 to send your W-2. Check your numbers before you file.",
+      "source": "the IRS",
+      "link": "https://www.irs.gov/forms-pubs/about-form-w-2"
+    },
+    {
+      "date": "2027-02-15",
+      "title": "Presidents Day",
+      "say": "A federal holiday. Banks and federal offices are closed and the stock market takes the day off.",
+      "source": "the U.S. Office of Personnel Management",
+      "link": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+    },
+    {
+      "date": "2027-04-15",
+      "title": "Tax Day",
+      "say": "April 15 is the filing deadline for 2026 federal returns and the first quarter estimated payment. File or request an extension.",
+      "source": "the IRS",
+      "link": "https://www.irs.gov/filing/when-to-file"
     }
   ]
 }
