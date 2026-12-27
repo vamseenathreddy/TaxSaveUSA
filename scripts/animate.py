@@ -380,7 +380,10 @@ def load(spec_path, voice_dir):
         audio = pcm(Path(voice_dir) / f"{i}.wav")
         # cut the service's trailing silence so lines follow each other closely
         dur = words[-1][0] + words[-1][1] + 0.22 + (1.2 if i == len(spec["scenes"]) - 1 else 0)
-        dur = round(dur * FPS) / FPS
+        if (Path(voice_dir) / "continuous").exists():  # one recorded take: play it exactly as spoken
+            dur = len(audio) / 24000 + (1.2 if i == len(spec["scenes"]) - 1 else 0)
+        else:
+            dur = round(dur * FPS) / FPS
         n = int(dur * 24000)
         audio = np.pad(audio[:n], (0, max(0, n - len(audio))))
         scenes.append(dict(s, start=start, dur=dur, audio=audio, groups=captions(words)))

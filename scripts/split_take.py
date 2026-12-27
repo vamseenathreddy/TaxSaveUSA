@@ -31,6 +31,24 @@ def pauses(a, rate):
     return out
 
 
+def tighten(a, rate, keep=0.45):
+    """shorten long dead air to `keep` seconds; breaths are louder than the floor and stay"""
+    hop = rate // 100
+    quiet = [np.sqrt(np.mean(a[i:i + hop] ** 2)) < 0.004 for i in range(0, len(a), hop)]
+    out, i = [], 0
+    while i < len(quiet):
+        j = i
+        while j < len(quiet) and quiet[j] == quiet[i]:
+            j += 1
+        piece = a[i * hop:j * hop]
+        most = int(keep * rate)
+        if quiet[i] and len(piece) > most:
+            piece = np.concatenate([piece[:most // 2], piece[-most // 2:]])
+        out.append(piece)
+        i = j
+    return np.concatenate(out)
+
+
 def cut(gaps, start, end, sizes, reach):
     """len(sizes)-1 pauses between start and end, in order, near where the text lengths say they fall"""
     chosen, last = [], start
@@ -50,6 +68,7 @@ def run(spec_path, take, out):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     a, rate = sf.read(take, dtype="float32")
+    a = tighten(a, rate)
     loud = np.flatnonzero(np.abs(a) > 0.01)
     gaps = pauses(a, rate)
     spans, chosen = cut(gaps, loud[0] / rate, loud[-1] / rate, [spoken(s["say"], spec) for s in spec["scenes"]], 2.5)
@@ -57,17 +76,21 @@ def run(spec_path, take, out):
     for i, (scene, (s0, s1)) in enumerate(zip(spec["scenes"], spans)):
         phrases = re.split(r"(?<=[.?!,])\s+", scene["say"].strip())
         inner, _ = cut(gaps, s0, s1, [spoken(p, spec) for p in phrases], 1.0)
+        # keep every breath and pause: neighbouring scenes meet in the middle of the gap between them
+        head = 0.0 if i == 0 else (spans[i - 1][1] + s0) / 2
+        tail = len(a) / rate if i == len(spans) - 1 else (s1 + spans[i + 1][0]) / 2
         words = []
         for phrase, (p0, p1) in zip(phrases, inner):
             toks = phrase.split()
             weights = [spoken(w, spec) + 1 for w in toks]
-            t = p0 - s0
+            t = p0 - head
             for w, n in zip(toks, weights):
                 d = (p1 - p0) * n / sum(weights)
                 words.append([round(t, 3), round(d, 3), w])
                 t += d
-        sf.write(out / f"{i}.wav", a[max(0, int((s0 - 0.03) * rate)):int((s1 + 0.2) * rate)], rate)
+        sf.write(out / f"{i}.wav", a[int(head * rate):int(tail * rate)], rate)
         (out / f"{i}.json").write_text(json.dumps(words))
+    (out / "continuous").touch()
 
 
 if __name__ == "__main__":

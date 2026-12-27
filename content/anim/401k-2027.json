@@ -6,49 +6,49 @@
    "art": "hook",
    "head": "401(k) IN 2027",
    "big": "+$1,000",
-   "say": "In 2027, your 401(k) gets $1,000 more room. So what can that become?"
+   "say": "Your 401(k) just got $1,000 more room for 2027. So, what could that turn into?"
   },
   {
    "art": "limit",
    "head": "NEW 2027 LIMIT",
    "big": "$25,500",
-   "say": "The new limit is $25,500, up from $24,500."
+   "say": "The new limit? It's $25,500. This year it's $24,500."
   },
   {
    "art": "grow",
    "head": "$1,000 A YEAR, 30 YEARS",
    "big": "$94,000",
-   "say": "Add just that extra thousand every year. If it earns 7% a year, in 30 years it grows to about $94,000."
+   "say": "Now imagine you add just that extra $1,000 every year. If it earns 7% a year, in 30 years, it's about $94,000!"
   },
   {
    "art": "risk",
    "head": "7% IS AN EXAMPLE",
    "big": "NOT A PROMISE",
-   "say": "7% is only an example. Markets go up and down, and nothing is promised."
+   "say": "But let's be honest. 7% is only an example. Markets go up, markets go down, and nothing is promised."
   },
   {
    "art": "match",
    "head": "STEP 1",
    "big": "FULL MATCH",
-   "say": "So start here. First, put in enough to get your full employer match."
+   "say": "So, where do you start? First, grab your full employer match. Don't leave that money behind."
   },
   {
    "art": "raise",
    "head": "STEP 2",
    "big": "+1% IN JAN",
-   "say": "Second, raise your contribution by just 1% in January."
+   "say": "Second, in January, raise your contribution by just 1%."
   },
   {
    "art": "funds",
    "head": "STEP 3",
    "big": "LOW FEES",
-   "say": "Third, check your fund fees. A low cost index fund lets you keep more of what you earn."
+   "say": "Third, take a peek at your fund fees. With a low cost index fund, you keep more of what you earn."
   },
   {
    "art": "end",
    "head": "MONEY IDEAS EVERY DAY",
    "big": "SUBSCRIBE",
-   "say": "Which step will you take first? Subscribe to TaxSaveUSA, for money ideas every day."
+   "say": "So, which step will you take first? Subscribe to TaxSaveUSA, for money ideas every day."
   }
  ],
  "speak": {
