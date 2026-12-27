@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cut one recorded take of a whole script into scenes, using its pauses: split_take.py SPEC take.wav OUT
-writes <OUT>/<i>.wav and <i>.json (word timings), the same files tts_lines.py makes."""
+writes <OUT>/<i>.wav and <i>.json (word timings), one file per scene."""
 import json
 import re
 import sys
@@ -63,7 +63,7 @@ def cut(gaps, start, end, sizes, reach):
     return [(edges[2 * i], edges[2 * i + 1]) for i in range(len(sizes))], chosen
 
 
-def run(spec_path, take, out):
+def run(spec_path, take, out, cuts=None):
     spec = json.loads(Path(spec_path).read_text())
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
@@ -71,8 +71,13 @@ def run(spec_path, take, out):
     a = tighten(a, rate)
     loud = np.flatnonzero(np.abs(a) > 0.01)
     gaps = pauses(a, rate)
-    spans, chosen = cut(gaps, loud[0] / rate, loud[-1] / rate, [spoken(s["say"], spec) for s in spec["scenes"]], 2.5)
-    print("scene pauses:", [round(y - x, 2) for x, y in chosen])
+    first, last = loud[0] / rate, loud[-1] / rate
+    if cuts:  # scene boundaries given by hand (seconds), after checking the clips by ear or speech-to-text
+        edges = [first, *cuts, last]
+        spans = list(zip(edges[:-1], edges[1:]))
+    else:
+        spans, chosen = cut(gaps, first, last, [spoken(s["say"], spec) for s in spec["scenes"]], 2.5)
+        print("scene pauses:", [round(y - x, 2) for x, y in chosen])
     for i, (scene, (s0, s1)) in enumerate(zip(spec["scenes"], spans)):
         phrases = re.split(r"(?<=[.?!,])\s+", scene["say"].strip())
         inner, _ = cut(gaps, s0, s1, [spoken(p, spec) for p in phrases], 1.0)
@@ -94,4 +99,4 @@ def run(spec_path, take, out):
 
 
 if __name__ == "__main__":
-    run(*sys.argv[1:4])
+    run(*sys.argv[1:4], [float(x) for x in sys.argv[4].split(",")] if len(sys.argv) > 4 else None)

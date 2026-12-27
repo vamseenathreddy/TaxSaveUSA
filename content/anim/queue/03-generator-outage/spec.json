@@ -1,0 +1,73 @@
+{
+ "slug": "generator-outage",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Winter Power Outage 2027: The Generator Mistake That Kills",
+ "description": "Carbon monoxide has no smell and no color. Where a generator must never go.\nSources: CDC and Ready.gov\n\n#winterstorm #poweroutage #generator #safety #2027\n\nGeneral safety information. Always follow local officials and call 911 in an emergency.",
+ "tags": [
+  "power outage safety",
+  "generator safety",
+  "carbon monoxide",
+  "winter storm",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "generator",
+   "head": "POWER OUT THIS WINTER?",
+   "big": "STOP",
+   "say": "Power's out, and you're freezing. Before you start that generator, listen.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "detector",
+   "head": "THE SILENT DANGER",
+   "big": "NO SMELL",
+   "say": "It gives off carbon monoxide. You can't see it, and you can't smell it."
+  },
+  {
+   "art": "icon",
+   "icon": "generator",
+   "head": "NEVER INSIDE",
+   "big": "NO GARAGE",
+   "say": "Never run it inside, not even in the garage with the door open.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "generator",
+   "head": "KEEP IT OUTSIDE",
+   "big": "20 FEET",
+   "say": "Keep it outside, at least 20 feet from windows and doors.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "detector",
+   "head": "NEVER HEAT WITH",
+   "big": "OVEN",
+   "say": "And never heat your home with a gas stove or oven.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "detector",
+   "head": "THIS WEEK",
+   "big": "CO ALARM",
+   "say": "This week, put a battery carbon monoxide alarm in your home, and test it.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone with a generator. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

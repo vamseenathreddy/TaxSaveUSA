@@ -1,0 +1,75 @@
+{
+ "slug": "hsa-2027",
+ "voice": "af_aoede",
+ "note": "Education only, not financial advice",
+ "playlist": "Money Ideas 2027",
+ "title": "HSA 2027 Limits: $4,500 Or $9,000 With A Tax Break",
+ "description": "The 2027 Health Savings Account limits, who can use one, and why people like it.\nSource: IRS Rev. Proc. 2026-24\n\n#HSA #taxtips #personalfinance #openenrollment #2027\n\nGeneral education only, not financial advice.",
+ "tags": [
+  "hsa 2027",
+  "health savings account",
+  "hsa limit",
+  "tax savings 2027",
+  "investing"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "$4,500": "four thousand five hundred dollars",
+  "$9,000": "nine thousand dollars"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "HSA IN 2027",
+   "big": "$4,500",
+   "say": "One account can cut your taxes and help with doctor bills. Do you have it?"
+  },
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "JUST YOU",
+   "big": "$4,500",
+   "say": "In 2027 you can put in up to $4,500 if the plan covers just you.",
+   "label": "self-only coverage"
+  },
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "FAMILY",
+   "big": "$9,000",
+   "say": "With family coverage, it's up to $9,000.",
+   "label": "family coverage"
+  },
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "THE CATCH",
+   "big": "HDHP ONLY",
+   "say": "The catch? You need a qualifying high deductible health plan.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "WHY PEOPLE LOVE IT",
+   "big": "TAX BREAK",
+   "say": "Money going in can lower your federal taxes, and medical spending comes out tax free.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "health",
+   "head": "IT STAYS YOURS",
+   "big": "ROLLS OVER",
+   "say": "What you don't use rolls over, and many plans let you invest it.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Check your health plan this week. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

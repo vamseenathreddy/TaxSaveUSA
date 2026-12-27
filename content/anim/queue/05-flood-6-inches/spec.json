@@ -1,0 +1,72 @@
+{
+ "slug": "flood-6-inches",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Flood Safety 2027: 6 Inches Of Water Can Knock You Down",
+ "description": "Moving water is stronger than it looks. Turn Around, Don't Drown.\nSource: National Weather Service\n\n#flood #flashflood #safety #weather #2027\n\nGeneral safety information. Always follow local officials and call 911 in an emergency.",
+ "tags": [
+  "flood safety",
+  "flash flood",
+  "turn around dont drown",
+  "natural disaster",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "flood_walk",
+   "head": "FLOOD SAFETY, 2027",
+   "big": "6 INCHES",
+   "say": "Just 6 inches of moving water can knock you off your feet."
+  },
+  {
+   "art": "icon",
+   "icon": "flood_car",
+   "head": "YOUR CAR",
+   "big": "1 FOOT",
+   "say": "And about one foot can carry a small car away."
+  },
+  {
+   "art": "icon",
+   "icon": "flood_car",
+   "head": "LOOKS SHALLOW?",
+   "big": "DON'T GUESS",
+   "say": "You can't tell how deep it is, or if the road under it is gone.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "turn",
+   "head": "THE RULE",
+   "big": "TURN AROUND",
+   "say": "So remember the rule. Turn around, don't drown.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "outside",
+   "head": "WATER RISING?",
+   "big": "GO HIGHER",
+   "say": "If water is rising, get to higher ground right away.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "phone",
+   "head": "STAY READY",
+   "big": "ALERTS ON",
+   "say": "Keep emergency alerts turned on, and leave when officials tell you to.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to a new driver. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

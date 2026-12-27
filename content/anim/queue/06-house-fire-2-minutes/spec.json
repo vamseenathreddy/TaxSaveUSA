@@ -1,0 +1,71 @@
+{
+ "slug": "house-fire-2-minutes",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Home Fire 2027: You May Have Only 2 Minutes To Get Out",
+ "description": "What to do before and during a home fire.\nSources: Ready.gov and the U.S. Fire Administration\n\n#homefire #firesafety #safety #family #2027\n\nGeneral safety information. Always follow local officials and call 911 in an emergency.",
+ "tags": [
+  "home fire escape",
+  "fire safety",
+  "smoke alarm",
+  "emergency plan",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "stopwatch",
+   "head": "HOME FIRE, 2027",
+   "big": "2 MINUTES",
+   "say": "Your smoke alarm goes off. You may have less than 2 minutes to get out."
+  },
+  {
+   "art": "icon",
+   "icon": "smoke",
+   "head": "SMOKE RISES",
+   "big": "GET LOW",
+   "say": "Get down low, and crawl under the smoke to the exit.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "exits",
+   "head": "PLAN AHEAD",
+   "big": "2 WAYS OUT",
+   "say": "Know two ways out of every room, before you ever need them."
+  },
+  {
+   "art": "icon",
+   "icon": "outside",
+   "head": "ONCE OUT",
+   "big": "STAY OUT",
+   "say": "Once you're out, stay out. Never go back in for things.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "phone",
+   "head": "THEN",
+   "big": "CALL 911",
+   "say": "Then call 911 from outside."
+  },
+  {
+   "art": "icon",
+   "icon": "detector",
+   "head": "TONIGHT",
+   "big": "TEST ALARMS",
+   "say": "Tonight, press the test button on your smoke alarm.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Practice it with your kids. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

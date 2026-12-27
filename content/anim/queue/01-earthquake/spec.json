@@ -1,0 +1,73 @@
+{
+ "slug": "earthquake",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Earthquake Safety 2027: What To Do In The First Seconds",
+ "description": "Drop, Cover, Hold On. What to do when the ground starts shaking, and two mistakes to avoid.\nSource: Ready.gov\n\n#earthquake #safety #emergencypreparedness #2027\n\nGeneral safety information. Always follow local officials and call 911 in an emergency.",
+ "tags": [
+  "earthquake safety",
+  "drop cover hold on",
+  "natural disaster",
+  "emergency preparedness",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "quake",
+   "head": "EARTHQUAKE, 2027",
+   "big": "DON'T RUN",
+   "say": "The ground starts shaking. What do you do first? Please, don't run outside.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "table",
+   "head": "STEP 1",
+   "big": "DROP",
+   "say": "Drop down onto your hands and knees, before the shaking drops you."
+  },
+  {
+   "art": "icon",
+   "icon": "table",
+   "head": "STEP 2",
+   "big": "COVER",
+   "say": "Get under a sturdy table. No table? Cover your head and neck with your arms.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "table",
+   "head": "STEP 3",
+   "big": "HOLD ON",
+   "say": "Hold on until the shaking stops.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "door",
+   "head": "OLD ADVICE",
+   "big": "NO DOORWAY",
+   "say": "And that doorway trick? Skip it. A doorway is not your safe spot.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "outside",
+   "head": "ALREADY OUTSIDE?",
+   "big": "STAY OUT",
+   "say": "Outside already? Stay out, away from buildings, trees and power lines.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Share this with your family. And subscribe to TaxSaveUSA, for ideas that protect you and your money."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "ltcg-one-day",
+ "voice": "af_aoede",
+ "note": "Education only, not financial advice",
+ "playlist": "Money Ideas 2027",
+ "title": "Stock Taxes 2027: Why One Extra Day Can Matter",
+ "description": "Short-term vs long-term capital gains in plain English. Hold more than one year and the federal rate can be lower.\nSource: IRS Topic 409\n\n#investing #capitalgains #taxtips #stocks #2027\n\nGeneral education only, not financial advice.",
+ "tags": [
+  "capital gains tax",
+  "long term vs short term",
+  "stock taxes",
+  "investing 2027",
+  "taxes on trading"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "hold",
+   "head": "STOCK TAXES, 2027",
+   "big": "WAIT!",
+   "say": "Selling a winning stock? Wait. One single day can change your tax bill."
+  },
+  {
+   "art": "icon",
+   "icon": "rates",
+   "head": "1 YEAR OR LESS",
+   "big": "SHORT TERM",
+   "say": "Sell after one year or less, and the gain is taxed like your paycheck.",
+   "label": "taxed as ordinary income"
+  },
+  {
+   "art": "icon",
+   "icon": "hold",
+   "head": "MORE THAN 1 YEAR",
+   "big": "LONG TERM",
+   "say": "Hold it more than one year, and it becomes a long term gain.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "rates",
+   "head": "LONG TERM RATES",
+   "big": "0, 15, 20%",
+   "say": "Those federal rates are usually 0, 15 or 20 percent, depending on your income."
+  },
+  {
+   "art": "icon",
+   "icon": "rates",
+   "head": "FOR MOST PEOPLE",
+   "big": "15% OR LESS",
+   "say": "For most people, it's no higher than 15 percent. State taxes can still apply."
+  },
+  {
+   "art": "icon",
+   "icon": "hold",
+   "head": "BEFORE YOU SELL",
+   "big": "CHECK THE DATE",
+   "say": "So before you hit sell, check the date you bought it."
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Would you have waited? Subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

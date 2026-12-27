@@ -323,6 +323,174 @@ def art_end(f, t, dur):
     f.text(690, 1090, "SUBSCRIBE", 56 * s, WHITE)
 
 
+# ---- picture library for any topic: s["art"] == "icon", with "icon", optional "label" and "mark" (ok|no) ----
+def house(cr, x, y, k=1.0, roof=RED):
+    box(cr, x - 130 * k, y - 40 * k, 260 * k, 200 * k, 14, (236, 240, 250))
+    col(cr, roof)
+    cr.move_to(x - 165 * k, y - 30 * k)
+    cr.line_to(x, y - 175 * k)
+    cr.line_to(x + 165 * k, y - 30 * k)
+    cr.fill()
+    box(cr, x - 32 * k, y + 60 * k, 64 * k, 100 * k, 10, (150, 100, 70))
+    for dx in (-95, 45):
+        box(cr, x + dx * k, y + 2 * k, 50 * k, 50 * k, 8, (120, 180, 240))
+
+
+def person(cr, x, y, pose="stand", rgb=GOLD):
+    if pose == "crawl":
+        disc(cr, x + 70, y - 40, 30, rgb)
+        line(cr, [(x - 50, y - 20), (x + 45, y - 30)], rgb, 44)
+        line(cr, [(x - 50, y - 15), (x - 75, y + 40), (x - 120, y + 42)], rgb, 26)
+        line(cr, [(x + 30, y - 20), (x + 55, y + 42)], rgb, 24)
+    elif pose == "duck":
+        disc(cr, x + 40, y - 45, 30, rgb)
+        line(cr, [(x - 40, y - 5), (x + 25, y - 30)], rgb, 50)
+        line(cr, [(x - 40, y), (x - 20, y + 45), (x - 80, y + 48)], rgb, 26)
+        line(cr, [(x + 20, y - 20), (x + 55, y - 62), (x + 25, y - 76)], rgb, 20)
+    else:
+        disc(cr, x, y - 120, 32, rgb)
+        line(cr, [(x, y - 80), (x, y)], rgb, 46)
+        line(cr, [(x, y), (x - 34, y + 90)], rgb, 24)
+        line(cr, [(x, y), (x + 34, y + 90)], rgb, 24)
+        line(cr, [(x - 55, y - 20), (x, y - 65), (x + 55, y - 20)], rgb, 18)
+
+
+def car(cr, x, y, rgb=RED):
+    box(cr, x - 85, y - 75, 170, 80, 36, rgb)
+    box(cr, x - 150, y - 20, 300, 80, 30, rgb)
+    box(cr, x - 62, y - 62, 56, 42, 10, (190, 225, 255))
+    box(cr, x + 8, y - 62, 56, 42, 10, (190, 225, 255))
+    for dx in (-90, 90):
+        disc(cr, x + dx, y + 62, 34, (30, 40, 66))
+        disc(cr, x + dx, y + 62, 13, (200, 205, 220))
+
+
+def water(cr, t, top, bottom=1220):
+    for k, a in ((0, 0.85), (1, 0.6)):
+        col(cr, (50, 140, 230), a)
+        cr.move_to(450, bottom)
+        for x in range(450, 921, 10):
+            cr.line_to(x, top + 14 * k + 12 * math.sin(x * 0.03 - t * (4 + k)))
+        cr.line_to(920, bottom)
+        cr.fill()
+
+
+def art_icon(f, t, dur, s):
+    cr, name = f.cr, s["icon"]
+    x, y = 690, 1000
+    if name == "quake":
+        j = 9 * math.sin(t * 34)
+        house(cr, x + j, y)
+        line(cr, [(470, 1185), (560, 1170), (610, 1200), (690, 1168), (760, 1202), (830, 1172), (905, 1188)], GOLD, 12)
+    elif name == "table":
+        j = 3 * math.sin(t * 30)
+        box(cr, 490 + j, 890, 400, 44, 14, (176, 116, 70))
+        for lx in (515, 835):
+            box(cr, lx + j, 925, 30, 240, 10, (150, 98, 60))
+        person(cr, 680, 1100, "duck")
+    elif name == "door":
+        box(cr, 580, 800, 220, 390, 14, (236, 240, 250))
+        box(cr, 604, 824, 172, 366, 8, (150, 100, 70))
+        disc(cr, 745, 1010, 13, GOLD)
+    elif name == "outside":
+        house(cr, 760, 1030, 0.75)
+        person(cr, 530 + 50 * min(t, 1.5), 1070)
+    elif name == "generator":
+        house(cr, 530, 1060, 0.55)
+        box(cr, 770, 1055, 140, 100, 18, (250, 150, 40))
+        box(cr, 790, 1075, 60, 40, 8, (30, 40, 66))
+        for i in range(4):
+            p = (t * 0.7 + i / 4) % 1
+            disc(cr, 900 - 30 * p, 1040 - 190 * p, 16 + 30 * p, (190, 196, 210), 0.65 * (1 - p))
+        line(cr, [(625, 1190), (760, 1190)], GOLD, 10)
+        for ex, d in ((625, 1), (760, -1)):
+            line(cr, [(ex + 22 * d, 1170), (ex, 1190), (ex + 22 * d, 1210)], GOLD, 10)
+    elif name == "detector":
+        for i in range(3):
+            p = (t * 0.9 + i / 3) % 1
+            col(cr, GOLD, 1 - p)
+            cr.set_line_width(12)
+            cr.arc(x, y - 20, 120 + 110 * p, 0, 2 * math.pi)
+            cr.stroke()
+        disc(cr, x, y - 20, 140, (236, 240, 250))
+        disc(cr, x, y - 20, 94, (206, 212, 228))
+        disc(cr, x, y - 20, 24, RED if (t * 2.5) % 1 < 0.5 else (120, 40, 50))
+    elif name in ("flood_walk", "flood_car"):
+        rise = ease(t / 2.5)
+        if name == "flood_walk":
+            person(cr, x, 1090)
+            water(cr, t, 1185 - 55 * rise)
+        else:
+            car(cr, x + 14 * math.sin(t * 1.8) * rise, 1050)
+            water(cr, t, 1180 - 110 * rise)
+    elif name == "turn":
+        water(cr, t, 1150)
+        car(cr, 760 - 120 * ease((t - 0.3) / 2.0), 1010, (64, 160, 224))
+        col(cr, GOLD)
+        cr.set_line_width(26)
+        cr.arc(690, 865, 62, math.pi, 2.35 * math.pi)
+        cr.stroke()
+        line(cr, [(600, 850), (628, 885), (662, 858)], GOLD, 24)
+    elif name == "smoke":
+        for i in range(9):
+            disc(cr, 470 + i * 55, 810 + 22 * math.sin(t * 2 + i), 70, (150, 156, 172), 0.72)
+        person(cr, 660 + 40 * math.sin(t * 0.8), 1130, "crawl")
+        line(cr, [(470, 1185), (910, 1185)], WHITE, 8)
+    elif name == "stopwatch":
+        k = min(1.0, t / max(2.0, dur - 0.8))
+        box(cr, x - 30, 782, 60, 60, 12, (200, 206, 222))
+        disc(cr, x, 1010, 190, (200, 206, 222))
+        disc(cr, x, 1010, 164, WHITE)
+        col(cr, RED, 0.8)
+        cr.move_to(x, 1010)
+        cr.arc(x, 1010, 150, -math.pi / 2, -math.pi / 2 + 2 * math.pi * max(0.001, k))
+        cr.fill()
+        secs = int(120 * k)
+        f.text(x, 1010, f"{secs // 60}:{secs % 60:02d}", 110, NAVY, ANTON)
+    elif name == "exits":
+        for i, dx in enumerate((-125, 125)):
+            box(cr, x + dx - 90, 850, 180, 330, 14, (236, 240, 250))
+            box(cr, x + dx - 70, 870, 140, 310, 8, (150, 100, 70) if i == 0 else (120, 180, 240))
+            f.text(x + dx, 815, f"WAY {i + 1}", 62 * pop((t - i * 0.6) / 0.4), GOLD, ANTON, stroke=4)
+    elif name == "phone":
+        box(cr, x - 130, 790, 260, 420, 46, (30, 40, 66))
+        box(cr, x - 112, 812, 224, 376, 26, (236, 240, 250))
+        box(cr, x - 92, 860 + 8 * math.sin(t * 7), 184, 110, 22, RED)
+        f.text(x, 915 + 8 * math.sin(t * 7), "ALERT", 50, WHITE)
+    elif name == "health":
+        box(cr, x - 170, 900, 340, 270, 70, WHITE, 0.16)
+        for row in range(int(ease(t / 2.5) * 4) + 1):
+            for k in range(4):
+                coin(cr, x - 120 + k * 80, 1135 - row * 46, 34)
+        disc(cr, x, 830, 74, WHITE)
+        box(cr, x - 17, 782, 34, 96, 8, RED)
+        box(cr, x - 48, 813, 96, 34, 8, RED)
+    elif name == "hold":
+        g = pop(t / 0.6)
+        box(cr, x - 170 * g, 810, 340 * g, 330 * g, 30, WHITE)
+        box(cr, x - 170 * g, 810, 340 * g, 84 * g, 30, MINT)
+        f.text(x, 852, "HOLD", 52 * g, NAVY)
+        f.text(x, 995, "1 YEAR", 110 * g, NAVY, ANTON, maxw=300)
+        f.text(x, 1085, "+ 1 DAY", 66 * g, RED, ANTON)
+    elif name == "rates":
+        for i, (lab, hgt) in enumerate((("0%", 40), ("15%", 170), ("20%", 250))):
+            g = ease((t - 0.3 - i * 0.6) / 0.8)
+            bx = 480 + i * 150
+            box(cr, bx, 1180 - max(4, hgt * g), 120, max(4, hgt * g), 18, (MINT, GOLD, RED)[i])
+            f.text(bx + 60, 1140 - hgt * g, lab, 60 * g, WHITE, ANTON, stroke=4)
+    mark = s.get("mark")
+    if mark and t > 0.5:
+        g = pop((t - 0.5) / 0.4)
+        disc(cr, 870, 800, 58 * g, (36, 190, 120) if mark == "ok" else (222, 52, 60))
+        if mark == "ok":
+            line(cr, [(845, 802), (864, 822), (897, 780)], WHITE, 16 * g)
+        else:
+            line(cr, [(846, 776), (894, 824)], WHITE, 16 * g)
+            line(cr, [(894, 776), (846, 824)], WHITE, 16 * g)
+    if s.get("label"):
+        f.text(690, 1232, s["label"], 38, WHITE, maxw=440, stroke=3)
+
+
 ART = {"hook": art_hook, "limit": art_limit, "grow": art_grow, "risk": art_risk, "match": art_match,
        "raise": art_raise, "funds": art_funds, "end": art_end}
 
@@ -377,7 +545,7 @@ def load(spec_path, voice_dir):
     scenes, start = [], 0.0
     for i, s in enumerate(spec["scenes"]):
         words = json.loads((Path(voice_dir) / f"{i}.json").read_text())
-        audio = pcm(Path(voice_dir) / f"{i}.wav")
+        audio = pcm(next(p for p in (Path(voice_dir) / f"{i}.{e}" for e in ("flac", "wav")) if p.exists()))
         # cut the service's trailing silence so lines follow each other closely
         dur = words[-1][0] + words[-1][1] + 0.22 + (1.2 if i == len(spec["scenes"]) - 1 else 0)
         if (Path(voice_dir) / "continuous").exists():  # one recorded take: play it exactly as spoken
@@ -405,10 +573,14 @@ def frame(spec, scenes, bgs, t):
     n = int(st * 24000)
     chunk = s["audio"][max(0, n - 500):n + 900].astype(np.float32)
     level = min(1.0, float(np.sqrt(np.mean(chunk ** 2))) / 5200) if len(chunk) else 0.0
-    ART[s["art"]](f, 2.6 if (i == 0 and t < 0.05) else st, s["dur"])
+    at = 2.6 if (i == 0 and t < 0.05) else st
+    if s["art"] == "icon":
+        art_icon(f, at, s["dur"], s)
+    else:
+        ART[s["art"]](f, at, s["dur"])
     presenter(f, t, level, spec["voice"].startswith(("af_", "bf_")), s["art"] != "end")
     draw_caption(f, s["groups"], st)
-    f.text(500, 1538, "Education only, not financial advice", 28, (210, 220, 240))
+    f.text(500, 1538, spec.get("note", "Education only, not financial advice"), 28, (210, 220, 240))
     box(cr, 0, 0, W * t / (scenes[-1]["start"] + scenes[-1]["dur"]), 12, 0, GOLD)
     return f.image()
 

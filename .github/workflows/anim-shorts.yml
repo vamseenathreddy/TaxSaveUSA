@@ -1,0 +1,59 @@
+name: anim-shorts
+
+# Two animated Shorts a day at random US times (scripts/anim_publish.py). Idle ticks finish in seconds.
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Post the next queued video now (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: anim-shorts
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Is a video due?
+        id: due
+        run: |
+          pick=$(python3 scripts/anim_publish.py decide ${{ inputs.force == 'true' && '--force' || '' }})
+          echo "pick=$pick" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.pick != ''
+        with:
+          python-version: "3.11"
+      - name: Install tools
+        if: steps.due.outputs.pick != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2
+          pip install -q tzdata numpy pillow cairocffi google-auth google-auth-oauthlib google-api-python-client requests
+      - name: Render and upload
+        if: steps.due.outputs.pick != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/anim_publish.py post ${{ steps.due.outputs.pick }}
+      - name: Record it
+        if: steps.due.outputs.pick != ''
+        run: |
+          git config user.name "anim-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/anim.json
+          git commit -qm "posted animated Short"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
