@@ -1,0 +1,15 @@
+{
+  "slug": "401k-2027",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+0%",
+  "scenes": [
+    {"art": "hook", "head": "401(k) IN 2027", "big": "+$1,000", "say": "In 2027, your four oh one k gets one thousand dollars more room. So what can that become?"},
+    {"art": "limit", "head": "NEW 2027 LIMIT", "big": "$25,500", "say": "The new limit is twenty five thousand five hundred dollars, up from twenty four thousand five hundred."},
+    {"art": "grow", "head": "$1,000 A YEAR, 30 YEARS", "big": "$94,000", "say": "Add just that extra thousand every year. If it earns seven percent a year, in thirty years it grows to about ninety four thousand dollars."},
+    {"art": "risk", "head": "7% IS AN EXAMPLE", "big": "NOT A PROMISE", "say": "Seven percent is only an example. Markets go up and down, and nothing is promised."},
+    {"art": "match", "head": "STEP 1", "big": "FULL MATCH", "say": "So start here. First, put in enough to get your full employer match."},
+    {"art": "raise", "head": "STEP 2", "big": "+1% IN JAN", "say": "Second, raise your contribution by just one percent in January."},
+    {"art": "funds", "head": "STEP 3", "big": "LOW FEES", "say": "Third, check your fund fees. A low cost index fund lets you keep more of what you earn."},
+    {"art": "end", "head": "2 MONEY IDEAS A DAY", "big": "SUBSCRIBE", "say": "Which step will you take first? Subscribe to Tax Save U S A, for two money ideas every day."}
+  ]
+}
