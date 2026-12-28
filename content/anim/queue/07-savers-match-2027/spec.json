@@ -1,0 +1,75 @@
+{
+ "slug": "savers-match-2027",
+ "voice": "af_aoede",
+ "playlist": "Money Ideas 2027",
+ "title": "Saver's Match 2027: Up To $1,000 Added To Your Retirement",
+ "description": "Starting with 2027 contributions, the federal Saver's Match can add up to 50% of the first $2,000 you put into a 401(k) or IRA. Full match up to $20,500 income (single), $30,750 (head of household) or $41,000 (married filing jointly), phasing out at $35,500, $53,250 and $71,000. Income means modified AGI. You must be 18 or older, not a student and not claimed as a dependent. Claim it on your 2027 return, filed in 2028.\nSource: IRS, https://www.irs.gov/credits-deductions/savers-match\n\n#saversmatch #retirement #401k #ira #2027\n\nEducation only, not financial advice.",
+ "tags": [
+  "savers match",
+  "savers match 2027",
+  "retirement savings",
+  "401k",
+  "IRA",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "$2,000": "two thousand dollars",
+  "2,000 dollars": "two thousand dollars",
+  "20,500 dollars": "twenty thousand five hundred dollars",
+  "41,000": "forty one thousand",
+  "401(k)": "four oh one k"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "match_2027",
+   "head": "SAVER'S MATCH 2027",
+   "big": "UP TO $1,000",
+   "say": "Starting in 2027, the government can add money to your retirement savings."
+  },
+  {
+   "art": "icon",
+   "icon": "match_2027",
+   "head": "HOW IT WORKS",
+   "big": "50% MATCH",
+   "say": "It matches up to half of the first 2,000 dollars you put in."
+  },
+  {
+   "art": "icon",
+   "icon": "match_2027",
+   "head": "WHERE IT GOES",
+   "big": "401(k) OR IRA",
+   "say": "It goes into a retirement account, not your pocket."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "SINGLE? FULL MATCH",
+   "big": "$20,500",
+   "say": "Single? You get the full match with income up to 20,500 dollars.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "MARRIED, JOINT",
+   "big": "$41,000",
+   "say": "Married filing jointly, it's 41,000. Above those, it shrinks, then stops."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "CHECK THIS",
+   "big": "18 OR OLDER",
+   "say": "You must be 18 or older, not a student, and nobody's dependent.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone starting out. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

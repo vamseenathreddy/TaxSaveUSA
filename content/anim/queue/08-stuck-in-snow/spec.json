@@ -1,0 +1,74 @@
+{
+ "slug": "stuck-in-snow",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Stuck In Snow 2027: Stay Alive In Your Car",
+ "description": "Stranded in a winter storm? Staying with your car is often the safest choice. Run the engine and heater about 10 minutes an hour, open a window slightly and keep snow off the exhaust pipe.\nSource: CDC, https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html\n\n#winterstorm #snow #winterdriving #safety #2027\n\nGeneral safety information. Always follow local officials and call 911 in an emergency.",
+ "tags": [
+  "stuck in snow",
+  "winter storm safety",
+  "stranded in car",
+  "winter driving",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "911": "nine one one"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "snow_car",
+   "head": "WINTER STORM, 2027",
+   "big": "STUCK?",
+   "say": "Stuck in your car in a snowstorm? Walking off may not be your best move."
+  },
+  {
+   "art": "icon",
+   "icon": "snow_car",
+   "head": "OFTEN SAFEST",
+   "big": "STAY INSIDE",
+   "say": "If you can't see or the roads are icy, staying in the car is often safest.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "phone",
+   "head": "GET HELP",
+   "big": "CALL 911",
+   "say": "Call for help, and tie something bright to your antenna.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "snow_car",
+   "head": "THE HIDDEN DANGER",
+   "big": "EXHAUST PIPE",
+   "say": "Clear the snow from your exhaust pipe, or deadly gas can build up inside."
+  },
+  {
+   "art": "icon",
+   "icon": "stopwatch",
+   "head": "HEATER",
+   "big": "10 MINUTES",
+   "say": "Run the engine about 10 minutes an hour, with a window open a little.",
+   "mark": "ok",
+   "seconds": 600
+  },
+  {
+   "art": "icon",
+   "icon": "snow_car",
+   "head": "STAY WARM",
+   "big": "LAYER UP",
+   "say": "Cover up, head too, with extra clothes or blankets.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone who drives in snow. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

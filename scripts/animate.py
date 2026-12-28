@@ -445,7 +445,7 @@ def art_icon(f, t, dur, s):
         cr.move_to(x, 1010)
         cr.arc(x, 1010, 150, -math.pi / 2, -math.pi / 2 + 2 * math.pi * max(0.001, k))
         cr.fill()
-        secs = int(120 * k)
+        secs = int(s.get("seconds", 120) * k)
         f.text(x, 1010, f"{secs // 60}:{secs % 60:02d}", 110, NAVY, ANTON)
     elif name == "exits":
         for i, dx in enumerate((-125, 125)):
@@ -478,6 +478,32 @@ def art_icon(f, t, dur, s):
             bx = 480 + i * 150
             box(cr, bx, 1180 - max(4, hgt * g), 120, max(4, hgt * g), 18, (MINT, GOLD, RED)[i])
             f.text(bx + 60, 1140 - hgt * g, lab, 60 * g, WHITE, ANTON, stroke=4)
+    elif name == "savings":
+        box(cr, x - 190, 820, 380, 360, 70, WHITE, 0.16)
+        for row in range(int(ease(t / 2.5) * 6) + 1):
+            for k in range(4):
+                coin(cr, x - 120 + k * 80 + (row % 2) * 12, 1135 - row * 46, 34)
+    elif name == "snow_car":
+        car(cr, x, 1060, (64, 160, 224))
+        col(cr, WHITE)
+        cr.move_to(450, 1220)
+        for sx in range(450, 921, 10):
+            cr.line_to(sx, 1130 - 14 * math.sin(sx * 0.025))
+        cr.line_to(920, 1220)
+        cr.fill()
+        for i in range(30):
+            p = (t * 0.22 + i * 0.137) % 1
+            disc(cr, 455 + (i * 89) % 460 + 12 * math.sin(t * 2 + i), 760 + 430 * p, 5 + i % 4, WHITE, 0.9)
+    elif name == "match_2027":
+        for i, (who, amt, c, rows) in enumerate((("YOU", "$2,000", (48, 126, 214), 6), ("MATCH", "$1,000", MINT, 3))):
+            bx = 560 + i * 240
+            n = int(ease((t - 0.3 - i * 1.0) / 1.2) * rows)
+            for k in range(n):
+                coin(cr, bx, 1110 - k * 38, 62)
+            box(cr, bx - 105, 1150, 210, 68, 26, c)
+            f.text(bx, 1184, who, 40, NAVY, maxw=190)
+            if n:
+                f.text(bx, 1055 - (n - 1) * 38 - 25, amt, 60, WHITE, ANTON, stroke=4)
     mark = s.get("mark")
     if mark and t > 0.5:
         g = pop((t - 0.5) / 0.4)
