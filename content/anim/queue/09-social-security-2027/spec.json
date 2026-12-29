@@ -1,0 +1,81 @@
+{
+ "slug": "social-security-2027",
+ "voice": "af_aoede",
+ "playlist": "Money Ideas 2027",
+ "title": "Social Security 2027: 3.6% Raise And One Limit To Know",
+ "description": "Social Security benefits rise 3.6% for 2027. The estimated average retired worker benefit goes from $2,095 to $2,170 a month. The increase begins with January 2027 benefits; SSI pays it starting December 31, 2026. If you are under full retirement age all year and still working, the 2027 earnings limit is $25,560: $1 in benefits is withheld for every $2 above it. Your notice is in your my Social Security account.\nSource: SSA, https://www.ssa.gov/news/en/cola/factsheets/2027.html\n\n#socialsecurity #cola #retirement #ssi #2027\n\nEducation only, not financial advice.",
+ "tags": [
+  "social security 2027",
+  "cola 2027",
+  "social security raise",
+  "SSI",
+  "retirement",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "3.6%": "three point six percent",
+  "2,170": "two thousand one hundred seventy",
+  "25,560": "twenty five thousand five hundred sixty",
+  "SSI": "S S I"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "cola_2027",
+   "head": "SOCIAL SECURITY 2027",
+   "big": "+3.6%",
+   "say": "Your Social Security check changes in 2027. Here's the number."
+  },
+  {
+   "art": "icon",
+   "icon": "cola_2027",
+   "head": "THE RAISE",
+   "big": "3.6%",
+   "say": "Benefits go up 3.6% starting with January."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "AVERAGE RETIREE",
+   "big": "$2,170",
+   "say": "The average retired worker goes to about 2,170 dollars a month.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "cola_2027",
+   "head": "SSI",
+   "big": "DEC 31",
+   "say": "If you get SSI, your bigger payment starts December 31."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "STILL WORKING?",
+   "big": "$25,560",
+   "say": "Claimed early and still working? The 2027 earnings limit is 25,560 dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "OVER THE LIMIT",
+   "big": "$1 PER $2",
+   "say": "Go over it, and one dollar is held back for every two dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "phone",
+   "head": "CHECK YOURS",
+   "big": "MY SOCIAL SECURITY",
+   "say": "Your own new amount is in your online account.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to your parents. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "space-heater-3-feet",
+ "voice": "af_aoede",
+ "note": "General safety info. Call 911 in an emergency.",
+ "playlist": "Stay Safe 2027",
+ "title": "Space Heater 2027: The 3 Foot Rule That Prevents Fires",
+ "description": "Keep portable heaters at least three feet from drapes, furniture and bedding. Plug electric space heaters straight into a wall outlet, never an extension cord or power strip. Check cords and plugs for damage and turn heaters off when you sleep.\nSources: CPSC, https://www.cpsc.gov/Newsroom/News-Releases/2026/Keep-Warm-and-Safe-This-Winter-Tips-for-Using-Generators-Furnaces-and-Space-Heaters and Ready.gov, https://www.ready.gov/sites/default/files/2023-12/ready-gov_winterready_portable-heater-fire-safety_flyer.pdf\n\n#spaceheater #firesafety #winter #safety #2027\n\nGeneral safety information. Call 911 in an emergency.",
+ "tags": [
+  "space heater safety",
+  "space heater fire",
+  "winter safety",
+  "fire prevention",
+  "home safety",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "WINTER 2027",
+   "big": "STOP",
+   "say": "Running a space heater tonight? Check this first."
+  },
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "THE BIG RULE",
+   "big": "3 FEET",
+   "say": "Keep it at least three feet from curtains, furniture and bedding.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "PLUG IT IN",
+   "big": "WALL OUTLET",
+   "say": "Plug it straight into the wall.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "NEVER USE",
+   "big": "POWER STRIP",
+   "say": "Never use an extension cord or a power strip.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "LOOK CLOSELY",
+   "big": "THE CORD",
+   "say": "Cracked cord or damaged plug? Check before you switch it on."
+  },
+  {
+   "art": "icon",
+   "icon": "heater",
+   "head": "BEDTIME",
+   "big": "SWITCH OFF",
+   "say": "Going to sleep? Turn the heater off.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone who runs a heater. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

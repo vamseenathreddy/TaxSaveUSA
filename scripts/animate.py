@@ -405,6 +405,26 @@ def art_icon(f, t, dur, s):
         line(cr, [(625, 1190), (760, 1190)], GOLD, 10)
         for ex, d in ((625, 1), (760, -1)):
             line(cr, [(ex + 22 * d, 1170), (ex, 1190), (ex + 22 * d, 1210)], GOLD, 10)
+    elif name == "heater":
+        box(cr, x - 105, y - 110, 210, 280, 30, (236, 240, 250))
+        for i in range(5):
+            box(cr, x - 80, y - 80 + i * 44, 160, 22, 11, (250, 140, 40), 0.65 + 0.35 * math.sin(t * 5 + i))
+        for dx in (-75, 45):
+            box(cr, x + dx, y + 170, 30, 24, 8, (200, 205, 220))
+        for side in (-1, 1):
+            for i in range(3):
+                p = (t * 0.8 + i / 3) % 1
+                col(cr, GOLD, 1 - p)
+                cr.set_line_width(12)
+                cr.arc(x + side * (110 + 90 * p), y + 20, 45, -0.8 if side > 0 else math.pi - 0.8, 0.8 if side > 0 else math.pi + 0.8)
+                cr.stroke()
+    elif name == "cola_2027":
+        g = pop(t / 0.6)
+        box(cr, x - 170 * g, y - 190, 340 * g, 320 * g, 30, WHITE)
+        box(cr, x - 170 * g, y - 190, 340 * g, 80 * g, 30, RED)
+        f.text(x, y - 150, "JANUARY 2027", 40 * g, WHITE, maxw=320)
+        f.text(x, y + 10, "+3.6%", 110 * g, NAVY, ANTON, maxw=320)
+        coin(cr, x + 150, y + 150, 46, math.cos(t * 5))
     elif name == "detector":
         for i in range(3):
             p = (t * 0.9 + i / 3) % 1
