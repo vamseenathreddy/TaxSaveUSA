@@ -1,0 +1,79 @@
+{
+ "slug": "standard-deduction-2027",
+ "voice": "af_aoede",
+ "playlist": "Money Ideas 2027",
+ "title": "Standard Deduction 2027: The New IRS Numbers",
+ "description": "Tax year 2027 standard deduction: $16,600 for single or married filing separately, $33,200 for married filing jointly (up $1,000 from 2026) and $24,925 for head of household. These apply to returns filed in 2028. Itemize only if your eligible expenses are higher than your standard deduction.\nSource: IRS news release IR-2026-133, https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts\n\n#standarddeduction #taxes #irs #taxes2027 #2027\n\nEducation only, not tax advice.",
+ "tags": [
+  "standard deduction 2027",
+  "standard deduction",
+  "IRS 2027",
+  "taxes 2027",
+  "tax tips",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "16,600": "sixteen thousand six hundred",
+  "33,200": "thirty three thousand two hundred",
+  "24,925": "twenty four thousand nine hundred twenty five"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "TAXES 2027",
+   "big": "NEW NUMBERS",
+   "say": "The IRS just set how much income you can shield in 2027."
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "SINGLE",
+   "big": "$16,600",
+   "say": "Single? The standard deduction is 16,600 dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "MARRIED, JOINT",
+   "big": "$33,200",
+   "say": "Married filing jointly, it's 33,200 dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "HEAD OF HOUSEHOLD",
+   "big": "$24,925",
+   "say": "Head of household gets 24,925 dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "WHAT IT DOES",
+   "big": "LESS TAXED",
+   "say": "That amount comes off your income before federal tax is figured.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "ITEMIZE?",
+   "big": "COMPARE",
+   "say": "Only itemize if your deductions add up to more than that."
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "WHEN",
+   "big": "FILE IN 2028",
+   "say": "These are for 2027 income, on the return you file in 2028."
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone who files taxes. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

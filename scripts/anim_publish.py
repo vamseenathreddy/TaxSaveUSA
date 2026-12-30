@@ -10,7 +10,7 @@ import json
 import random
 import subprocess
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -29,14 +29,22 @@ def waiting():
     return sorted(d.name for d in QUEUE.iterdir() if (d / "spec.json").exists() and d.name not in done)
 
 
+CATCH_UP_FROM = "2026-12-30"  # never back-fill days before this fix
+CATCH_UP_UNTIL = 8 * 60  # US Eastern
+
+
 def decide(force):
     now = datetime.now(ZoneInfo("America/New_York"))
     day, minute = now.date().isoformat(), now.hour * 60 + now.minute
-    used = {p["slot"] for p in state()["posted"] if p["date"] == day}
-    for slot, (a, b) in enumerate(WINDOWS):
-        if slot in used:
-            continue
-        if force or minute >= random.Random(f"{day}-{slot}").randrange(a, b):
+    posted = {(p["date"], p["slot"]) for p in state()["posted"]}
+    due = [(day, slot) for slot, (a, b) in enumerate(WINDOWS)
+           if force or minute >= random.Random(f"{day}-{slot}").randrange(a, b)]
+    # GitHub can leave hours between scheduled runs, so the evening slot may only be seen after midnight
+    yesterday = (now.date() - timedelta(days=1)).isoformat()
+    if minute < CATCH_UP_UNTIL and yesterday >= CATCH_UP_FROM:
+        due.insert(0, (yesterday, 1))
+    for day, slot in due:
+        if (day, slot) not in posted:
             left = waiting()
             if not left:
                 print("::warning::The video queue is empty, so nothing was posted.", file=sys.stderr)

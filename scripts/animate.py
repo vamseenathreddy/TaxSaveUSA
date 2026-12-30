@@ -498,6 +498,28 @@ def art_icon(f, t, dur, s):
             bx = 480 + i * 150
             box(cr, bx, 1180 - max(4, hgt * g), 120, max(4, hgt * g), 18, (MINT, GOLD, RED)[i])
             f.text(bx + 60, 1140 - hgt * g, lab, 60 * g, WHITE, ANTON, stroke=4)
+    elif name == "deduction_2027":
+        g = pop(t / 0.6)
+        box(cr, x - 150 * g, 800, 300 * g, 390 * g, 26, WHITE)
+        box(cr, x - 150 * g, 800, 300 * g, 80 * g, 26, (48, 126, 214))
+        f.text(x, 840, "TAX 2027", 46 * g, WHITE, maxw=270)
+        for i in range(5):
+            box(cr, x - 110, 920 + i * 52, 220 * ease((t - 0.4 - i * 0.2) / 0.6), 20, 10, (170, 180, 205))
+        coin(cr, x + 150, 1160, 52, math.cos(t * 5))
+    elif name == "pipe":
+        box(cr, 450, 850, 380, 80, 20, (160, 170, 190))
+        box(cr, 770, 850, 80, 190, 20, (160, 170, 190))
+        box(cr, 750, 1025, 120, 36, 12, (200, 205, 220))
+        box(cr, 580, 790, 100, 30, 12, RED)
+        box(cr, 615, 805, 30, 55, 8, (200, 205, 220))
+        for i in range(3):
+            p = (t * 0.9 + i / 3) % 1
+            disc(cr, 810, 1080 + 130 * p * p, 18, (70, 160, 240), 1 - 0.5 * p)
+        for i, (fx, fy) in enumerate(((520, 1060), (640, 1140), (490, 1180))):
+            for a in range(3):
+                an = a * math.pi / 3 + t * 0.5 + i
+                dx, dy = 38 * math.cos(an), 38 * math.sin(an)
+                line(cr, [(fx - dx, fy - dy), (fx + dx, fy + dy)], WHITE, 8)
     elif name == "savings":
         box(cr, x - 190, 820, 380, 360, 70, WHITE, 0.16)
         for row in range(int(ease(t / 2.5) * 6) + 1):

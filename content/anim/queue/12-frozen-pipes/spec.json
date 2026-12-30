@@ -1,0 +1,73 @@
+{
+ "slug": "frozen-pipes",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Frozen Pipes 2027: Do This Before A Freezing Night",
+ "description": "Before a hard freeze, leave taps dripping, open the cabinet doors under sinks so warm air reaches the pipes, keep your home warm and know where your main water shutoff is. If a pipe freezes, never use a torch. Thaw it slowly with warm air from an electric hair dryer.\nSources: CDC, https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html and National Weather Service, https://www.weather.gov/box/winter_safety\n\n#frozenpipes #winter #homesafety #safety #2027\n\nGeneral safety information. Follow local officials.",
+ "tags": [
+  "frozen pipes",
+  "prevent frozen pipes",
+  "winter home tips",
+  "extreme cold",
+  "home safety",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "WINTER 2027",
+   "big": "FREEZING?",
+   "say": "Freezing tonight? Protect your water pipes before bed."
+  },
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "FIRST",
+   "big": "LET IT DRIP",
+   "say": "Leave your taps slightly open, so they drip.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "UNDER THE SINK",
+   "big": "OPEN DOORS",
+   "say": "Open the cabinet doors, so warm air reaches the pipes.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "KNOW THIS",
+   "big": "SHUTOFF",
+   "say": "Find your main water shutoff now, in case a pipe bursts."
+  },
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "IF IT FREEZES",
+   "big": "NO TORCH",
+   "say": "Pipe frozen? Never thaw it with a torch.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "pipe",
+   "head": "INSTEAD",
+   "big": "HAIR DRYER",
+   "say": "Warm it slowly with an electric hair dryer.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone in the cold. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}
