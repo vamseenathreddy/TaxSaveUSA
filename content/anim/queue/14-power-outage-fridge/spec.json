@@ -1,0 +1,80 @@
+{
+ "slug": "power-outage-fridge",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Power Outage 2027: How Long Is Food In Your Fridge Safe?",
+ "description": "With the doors kept closed, a fridge keeps food safe for up to 4 hours without power. A full freezer lasts about 48 hours, a half full one 24 hours. After 4 hours without power, throw out refrigerated meat, fish, eggs, milk and leftovers. Never taste food to check it, and do not put perishable food out in the snow. When in doubt, throw it out.\nSources: CDC, https://www.cdc.gov/natural-disasters/psa-toolkit/discarding-food-after-a-power-outage.html and FoodSafety.gov, https://www.foodsafety.gov/keep-food-safe/food-safety-in-disaster-or-emergency\n\n#poweroutage #foodsafety #winterstorm #safety #2027\n\nGeneral safety information. Follow local officials.",
+ "tags": [
+  "power outage",
+  "food safety",
+  "fridge without power",
+  "winter storm",
+  "emergency preparedness",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "POWER OUT?",
+   "big": "IS IT SAFE?",
+   "say": "Power's out. How long is the food in your fridge safe?"
+  },
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "FRIDGE",
+   "big": "4 HOURS",
+   "say": "Up to 4 hours, if you keep the door closed."
+  },
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "FULL FREEZER",
+   "big": "48 HOURS",
+   "say": "A full freezer lasts about 48 hours. Half full, only 24."
+  },
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "AFTER 4 HOURS",
+   "big": "THROW OUT",
+   "say": "After 4 hours, throw out meat, fish, eggs, milk and leftovers.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "NEVER",
+   "big": "TASTE IT",
+   "say": "Never taste food to see if it's okay.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "snow_car",
+   "head": "SNOW OUTSIDE?",
+   "big": "NOT A FRIDGE",
+   "say": "And don't set your food out in the snow.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "fridge",
+   "head": "REMEMBER",
+   "big": "IN DOUBT?",
+   "say": "When in doubt, throw it out.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone in a storm. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

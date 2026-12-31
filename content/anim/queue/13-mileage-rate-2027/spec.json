@@ -1,0 +1,79 @@
+{
+ "slug": "mileage-rate-2027",
+ "voice": "af_aoede",
+ "playlist": "Money Ideas 2027",
+ "title": "IRS Mileage Rate 2027: 76.5 Cents A Mile For Business",
+ "description": "For 2027, the IRS standard mileage rate for business use is 76.5 cents per mile, starting January 1. Medical miles (and moving miles for certain active-duty military and intelligence community members) are 22.5 cents, and charity miles are 14 cents. The standard rate is optional: you may calculate actual costs instead. Most employees cannot deduct unreimbursed travel expenses.\nSource: IRS news release IR-2026-155, https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027\n\n#mileagerate #selfemployed #taxes #irs #2027\n\nEducation only, not tax advice.",
+ "tags": [
+  "mileage rate 2027",
+  "IRS mileage rate",
+  "self employed taxes",
+  "side hustle taxes",
+  "taxes 2027",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "76.5": "seventy six and a half",
+  "22.5": "twenty two and a half"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "mileage_2027",
+   "head": "TAXES 2027",
+   "big": "DRIVE FOR WORK?",
+   "say": "Drive for your own business? Your 2027 mileage rate is here."
+  },
+  {
+   "art": "icon",
+   "icon": "mileage_2027",
+   "head": "BUSINESS MILES",
+   "big": "76.5 CENTS",
+   "say": "The IRS rate is 76.5 cents a mile, starting January 1st."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "EXAMPLE",
+   "big": "$765",
+   "say": "So 1,000 business miles works out to 765 dollars in deductions.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "mileage_2027",
+   "head": "MEDICAL MILES",
+   "big": "22.5 CENTS",
+   "say": "Medical miles are 22.5 cents."
+  },
+  {
+   "art": "icon",
+   "icon": "mileage_2027",
+   "head": "CHARITY MILES",
+   "big": "14 CENTS",
+   "say": "Charity miles stay at 14 cents."
+  },
+  {
+   "art": "icon",
+   "icon": "mileage_2027",
+   "head": "EMPLOYEES",
+   "big": "MOSTLY NO",
+   "say": "But most employees can't deduct unreimbursed work miles.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "YOUR CHOICE",
+   "big": "COMPARE",
+   "say": "The standard rate is optional. You can figure actual car costs instead."
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone with a side gig. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}

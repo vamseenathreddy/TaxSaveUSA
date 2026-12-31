@@ -546,6 +546,28 @@ def art_icon(f, t, dur, s):
             f.text(bx, 1184, who, 40, NAVY, maxw=190)
             if n:
                 f.text(bx, 1055 - (n - 1) * 38 - 25, amt, 60, WHITE, ANTON, stroke=4)
+    elif name == "mileage_2027":
+        box(cr, 450, 1150, 470, 56, 14, (70, 78, 100))
+        for i in range(5):
+            box(cr, 460 + (i * 100 - t * 160) % 430, 1173, 40, 10, 5, GOLD)
+        car(cr, x, 1062 + 3 * math.sin(t * 9), (64, 160, 224))
+        g = pop(t / 0.6)
+        box(cr, x - 160 * g, 790, 320 * g, 140 * g, 30, WHITE)
+        f.text(x, 790 + 70 * g, "IRS 2027", 56 * g, NAVY, ANTON, maxw=290)
+    elif name == "fridge":
+        box(cr, x - 140, 780, 280, 420, 34, (236, 240, 250))
+        box(cr, x - 140, 930, 280, 10, 4, (160, 170, 190))
+        for hy in (820, 965):
+            box(cr, x + 85, hy, 18, 80, 9, (120, 130, 155))
+        for fx, fy in ((x - 40, 855),):
+            for a in range(3):
+                an = a * math.pi / 3 + t * 0.5
+                dx, dy = 42 * math.cos(an), 42 * math.sin(an)
+                line(cr, [(fx - dx, fy - dy), (fx + dx, fy + dy)], (70, 160, 240), 10)
+        disc(cr, x - 40, 1070, 60, (48, 126, 214))
+        line(cr, [(x - 40, 1070), (x - 40, 1033)], WHITE, 10)
+        an = t * 1.2 - math.pi / 2
+        line(cr, [(x - 40, 1070), (x - 40 + 40 * math.cos(an), 1070 + 40 * math.sin(an))], WHITE, 10)
     mark = s.get("mark")
     if mark and t > 0.5:
         g = pop((t - 0.5) / 0.4)
