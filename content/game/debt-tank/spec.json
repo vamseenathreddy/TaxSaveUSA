@@ -1,0 +1,37 @@
+{
+ "slug": "debt-tank",
+ "voice": "af_aoede",
+ "scenes": [
+  {
+   "say": "Why does your credit card debt never seem to shrink? Look underground."
+  },
+  {
+   "say": "This tank is a $5,000 balance, at 22% APR."
+  },
+  {
+   "say": "Every month, about $92 of interest pours right back in."
+  },
+  {
+   "say": "So when you pay $100, only about $8 drains out."
+  },
+  {
+   "say": "Stick with $100, and it takes over 11 years."
+  },
+  {
+   "say": "Pay $250 instead, and it's empty in about 2 years."
+  },
+  {
+   "say": "Pay more than the minimum. Subscribe for money ideas every day."
+  }
+ ],
+ "speak": {
+  "$5,000": "five thousand dollar",
+  "22% APR": "twenty two percent A P R",
+  "$92": "ninety two dollars",
+  "$100": "one hundred dollars",
+  "$8": "eight dollars",
+  "11 years": "eleven years",
+  "$250": "two hundred fifty dollars",
+  "2 years": "two years"
+ }
+}

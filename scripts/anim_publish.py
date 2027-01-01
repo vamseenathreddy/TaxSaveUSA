@@ -8,6 +8,7 @@ Each queue folder is posted once, in name order. An empty queue posts nothing: c
 """
 import json
 import random
+import shutil
 import subprocess
 import sys
 from datetime import datetime, timedelta
@@ -62,8 +63,12 @@ def post(slug, day, slot):
     out.mkdir(exist_ok=True)
     spec = json.loads((d / "spec.json").read_text())
     base = [sys.executable, str(ROOT / ("scripts/game.py" if spec.get("game") else "scripts/animate.py")), str(d / "spec.json"), str(d / "voice")]
-    subprocess.run(base + ["--out", str(out / "short.mp4"), "--stills", str(out), "--at", "0"], check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "0.jpg"), str(out / "thumb.png")], check=True)
+    if (d / "short.mp4").exists():  # made beforehand (the cutaway films, scripts/cutaway.py)
+        shutil.copy(d / "short.mp4", out / "short.mp4")
+    else:
+        subprocess.run(base + ["--out", str(out / "short.mp4")], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "short.mp4"), "-frames:v", "1", str(out / "thumb.png")],
+                   check=True)
 
     sys.path.insert(0, str(ROOT / "scripts"))
     import upload_to_youtube as yt
