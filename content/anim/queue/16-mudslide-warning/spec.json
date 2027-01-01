@@ -1,0 +1,79 @@
+{
+ "slug": "mudslide-warning",
+ "voice": "af_aoede",
+ "note": "General safety info. Follow local officials.",
+ "playlist": "Stay Safe 2027",
+ "title": "Mudslide Safety 2027: The Warning Sound To Know",
+ "description": "Areas downhill and downstream from wildfire burn scars are highly prone to flash floods and debris flows. A debris flow can start after only a few minutes of intense rain and can move faster than you can run. A faint rumbling that grows louder is a warning sign. Leave early if you can, never cross a road with water or mud flowing, and if you are caught in the path, move uphill as quickly as possible. Follow evacuation orders.\\nSources: National Weather Service, https://www.weather.gov/cys/burnscarflashflood and https://www.weather.gov/bou/floodafterfire\\n\\n#mudslide #debrisflow #flashflood #safety #2027\\n\\nGeneral safety information. Follow local officials.",
+ "tags": [
+  "mudslide safety",
+  "debris flow",
+  "burn scar flooding",
+  "flash flood safety",
+  "emergency preparedness",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "debris",
+   "head": "HEAR THIS?",
+   "big": "GET OUT",
+   "say": "A low rumble getting louder in a storm? Move. Now."
+  },
+  {
+   "art": "icon",
+   "icon": "debris",
+   "head": "BURN SCARS",
+   "big": "HIGH RISK",
+   "say": "Land below a wildfire burn area is at high risk of mudslides."
+  },
+  {
+   "art": "icon",
+   "icon": "debris",
+   "head": "HEAVY RAIN",
+   "big": "MINUTES",
+   "say": "It can start after just a few minutes of intense rain."
+  },
+  {
+   "art": "icon",
+   "icon": "debris",
+   "head": "SPEED",
+   "big": "TOO FAST",
+   "say": "It can move faster than you can run."
+  },
+  {
+   "art": "icon",
+   "icon": "phone",
+   "head": "DON'T WAIT",
+   "big": "LEAVE EARLY",
+   "say": "Get local alerts, and leave early if you're told to.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "flood_car",
+   "head": "MUD ON ROAD?",
+   "big": "NEVER CROSS",
+   "say": "Never drive across flowing water or mud.",
+   "mark": "no"
+  },
+  {
+   "art": "icon",
+   "icon": "debris",
+   "head": "CAUGHT?",
+   "big": "GO UPHILL",
+   "say": "If you're in its path, get uphill as fast as you can.",
+   "mark": "ok"
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone near the hills. And subscribe to TaxSaveUSA, for ideas every day."
+  }
+ ]
+}

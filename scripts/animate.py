@@ -568,6 +568,32 @@ def art_icon(f, t, dur, s):
         line(cr, [(x - 40, 1070), (x - 40, 1033)], WHITE, 10)
         an = t * 1.2 - math.pi / 2
         line(cr, [(x - 40, 1070), (x - 40 + 40 * math.cos(an), 1070 + 40 * math.sin(an))], WHITE, 10)
+    elif name == "ira_2027":
+        g = pop(t / 0.6)
+        box(cr, x - 170 * g, 810, 340 * g, 340 * g, 30, WHITE)
+        box(cr, x - 170 * g, 810, 340 * g, 84 * g, 30, RED)
+        f.text(x, 852, "APRIL 2027", 48 * g, WHITE, maxw=310)
+        f.text(x, 1010, "15", 170 * g, NAVY, ANTON)
+        f.text(x, 1110, "IRA DEADLINE", 38 * g, NAVY, maxw=300)
+        coin(cr, x + 160, 1160, 50, math.cos(t * 5))
+    elif name == "debris":
+        col(cr, (120, 92, 70))
+        cr.move_to(450, 1200)
+        for px, py in ((450, 820), (530, 790), (920, 1150), (920, 1200)):
+            cr.line_to(px, py)
+        cr.fill()
+        for tx, ty in ((505, 800), (580, 838), (640, 890)):
+            line(cr, [(tx, ty), (tx, ty - 75)], (40, 34, 34), 12)
+            line(cr, [(tx, ty - 50), (tx + 22, ty - 72)], (40, 34, 34), 8)
+        house(cr, 830, 1080, 0.45)
+        for i in range(8):
+            p = (t * 0.45 + i / 8) % 1
+            disc(cr, 520 + 290 * p, 840 + 300 * p + 10 * math.sin(t * 9 + i), 22 + 20 * p, (96, 68, 48))
+        for i in range(3):
+            p = (t * 0.6 + i / 3) % 1
+            disc(cr, 540 + 300 * p, 830 + 295 * p, 20, (150, 156, 172))
+        for i in range(5):
+            line(cr, [(470 + i * 95, 760 - 30 * (i % 2)), (450 + i * 95, 810 - 30 * (i % 2))], (70, 160, 240), 7)
     mark = s.get("mark")
     if mark and t > 0.5:
         g = pop((t - 0.5) / 0.4)

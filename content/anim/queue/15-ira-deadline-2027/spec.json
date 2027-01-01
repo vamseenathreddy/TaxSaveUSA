@@ -1,0 +1,71 @@
+{
+ "slug": "ira-deadline-2027",
+ "voice": "af_aoede",
+ "playlist": "Money Ideas 2027",
+ "title": "IRA Deadline 2027: You Can Still Save For 2026",
+ "description": "It is 2027, but you can generally still put money in an IRA for 2026 until your tax filing due date, April 15, 2027 (extensions do not move it). The 2026 limit is $7,500, or $8,600 if you are 50 or older. The 2027 limit stays $7,500. You need taxable compensation, and income limits can affect Roth contributions and traditional IRA deductions. Tell your provider the money is for 2026.\\nSources: IRS Publication 590-A, https://www.irs.gov/publications/p590a and IRS 2026 limits, https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500\\n\\n#ira #rothira #retirement #taxes #2027\\n\\nEducation only, not tax advice.",
+ "tags": [
+  "IRA deadline 2027",
+  "IRA contribution 2026",
+  "Roth IRA 2027",
+  "IRA limit",
+  "retirement savings",
+  "2027"
+ ],
+ "speak": {
+  "TaxSaveUSA": "Tax Save U S A",
+  "IRA": "I R A"
+ },
+ "scenes": [
+  {
+   "art": "icon",
+   "icon": "ira_2027",
+   "head": "HAPPY 2027",
+   "big": "TOO LATE?",
+   "say": "It's 2027, but your 2026 IRA window is still open."
+  },
+  {
+   "art": "icon",
+   "icon": "ira_2027",
+   "head": "DEADLINE",
+   "big": "APRIL 15",
+   "say": "You can generally add money for 2026 until April 15th, 2027."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "2026 LIMIT",
+   "big": "$7,500",
+   "say": "The limit is 7,500 dollars."
+  },
+  {
+   "art": "icon",
+   "icon": "savings",
+   "head": "AGE 50+",
+   "big": "$8,600",
+   "say": "If you're 50 or older, it's 8,600.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "ira_2027",
+   "head": "PICK THE YEAR",
+   "big": "SAY 2026",
+   "say": "Tell your provider the money is for 2026.",
+   "mark": "ok"
+  },
+  {
+   "art": "icon",
+   "icon": "deduction_2027",
+   "head": "CHECK FIRST",
+   "big": "INCOME RULES",
+   "say": "You need earned income, and higher incomes can face limits."
+  },
+  {
+   "art": "end",
+   "head": "IDEAS EVERY DAY",
+   "big": "SUBSCRIBE",
+   "say": "Send this to someone who meant to save last year. And subscribe to TaxSaveUSA, for money ideas every day."
+  }
+ ]
+}
