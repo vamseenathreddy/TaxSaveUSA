@@ -1,0 +1,13 @@
+{
+ "slug": "money-mission-1000", "voice": "af_heart",
+ "scenes": [
+  {"kind": "hook", "say": "You just got $1,000. One move doubles it. Can you find it?"},
+  {"kind": "choose", "say": "Pick now. A, leave it in checking. B, pay your credit card. C, grab your job's match. 3, 2, 1."},
+  {"kind": "a", "say": "A. Your money just sits there. It earns almost nothing."},
+  {"kind": "b", "say": "B. Smart. At about 22% interest, you save around $220 a year."},
+  {"kind": "c", "say": "C. Boom! If your job matches dollar for dollar, your $1,000 becomes $2,000."},
+  {"kind": "order", "say": "So here's the winning order. Match first. Card debt next. Then a cash cushion."},
+  {"kind": "end", "say": "Did you pick right? Comment your letter, and subscribe for money ideas every day."}
+ ],
+ "speak": {"$1,000": "one thousand dollars", "$2,000": "two thousand dollars", "$220": "two hundred twenty dollars", "22%": "twenty two percent", "3, 2, 1.": "three, two, one.", "A,": "Ay,", "A.": "Ay."}
+}

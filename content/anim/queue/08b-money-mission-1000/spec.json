@@ -1,0 +1,56 @@
+{
+ "slug": "money-mission-1000",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You just got $1,000. One move doubles it. Can you find it?"
+  },
+  {
+   "kind": "choose",
+   "say": "Pick now. A, leave it in checking. B, pay your credit card. C, grab your job's match. 3, 2, 1."
+  },
+  {
+   "kind": "a",
+   "say": "A. Your money just sits there. It earns almost nothing."
+  },
+  {
+   "kind": "b",
+   "say": "B. Smart. At about 22% interest, you save around $220 a year."
+  },
+  {
+   "kind": "c",
+   "say": "C. Boom! If your job matches dollar for dollar, your $1,000 becomes $2,000."
+  },
+  {
+   "kind": "order",
+   "say": "So here's the winning order. Match first. Card debt next. Then a cash cushion."
+  },
+  {
+   "kind": "end",
+   "say": "Did you pick right? Comment your letter, and subscribe for money ideas every day."
+  }
+ ],
+ "speak": {
+  "$1,000": "one thousand dollars",
+  "$2,000": "two thousand dollars",
+  "$220": "two hundred twenty dollars",
+  "22%": "twenty two percent",
+  "3, 2, 1.": "three, two, one.",
+  "A,": "Ay,",
+  "A.": "Ay."
+ },
+ "game": true,
+ "playlist": "Money Ideas 2027",
+ "title": "You Got $1,000. Which Move Doubles It? Money Mission 2027",
+ "description": "Pick A, B or C: leave $1,000 in checking, pay down a credit card, or get your job's 401(k) match.\nAt about 22% APR, paying off $1,000 of card debt saves about $220 in a year. With a dollar for dollar match, $1,000 you contribute from your paycheck gets another $1,000. Match rules and vesting vary by employer, and not every job offers one.\nCard rate source: Federal Reserve G.19, https://www.federalreserve.gov/releases/g19/current/\n\n#personalfinance #moneytips #401k #financialadvice #2027\n\nEducation only, not financial advice.",
+ "tags": [
+  "best financial advice",
+  "financial advice",
+  "investment decision",
+  "401k match",
+  "credit card debt",
+  "money tips 2027",
+  "personal finance"
+ ]
+}

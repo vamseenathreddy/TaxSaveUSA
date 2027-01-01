@@ -27,3 +27,9 @@ automatically; make it the best channel. GitHub posts two a day by itself (.gith
    re-run split_take.py with the right cut times as a 4th argument. Convert the wavs to .flac and delete the wavs.
 7. Look at frames (scripts/animate.py spec.json voice --stills DIR --at 1,10,20), then commit and push to main.
 8. Never commit or print channel numbers or any key: these repositories are public.
+
+## Money Mission format (owner approved, 1 Jan 2027)
+Money ideas are made as a game: a hook, a choice of A, B or C, a 3-2-1 countdown, each reveal with a number, the
+winning order, then "Did you pick right?" and subscribe. Copy content/anim/queue/08b-money-mission-1000/spec.json
+("game": true, drawn by scripts/game.py; building signs are in game.py and change with the topic). Start from what
+people search for ("best financial advice", "investment decision") and say it in plain English.

@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "content/anim/queue"
 STATE = ROOT / "state/anim.json"
-WINDOWS = ((9 * 60, 13 * 60), (16 * 60, 21 * 60))  # minutes after midnight, US Eastern
+WINDOWS = ((12 * 60, 13 * 60), (15 * 60, 17 * 60))  # minutes after midnight, US Eastern: lunch, then afternoon
 
 
 def state():
@@ -61,7 +61,7 @@ def post(slug, day, slot):
     d, out = QUEUE / slug, ROOT / "out"
     out.mkdir(exist_ok=True)
     spec = json.loads((d / "spec.json").read_text())
-    base = [sys.executable, str(ROOT / "scripts/animate.py"), str(d / "spec.json"), str(d / "voice")]
+    base = [sys.executable, str(ROOT / ("scripts/game.py" if spec.get("game") else "scripts/animate.py")), str(d / "spec.json"), str(d / "voice")]
     subprocess.run(base + ["--out", str(out / "short.mp4"), "--stills", str(out), "--at", "0"], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "0.jpg"), str(out / "thumb.png")], check=True)
 
