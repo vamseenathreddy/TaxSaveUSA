@@ -99,8 +99,8 @@ def liquid(level, t) -> Soup:
         half = 1.17 * math.sqrt(max(0.0, 1 - (over / 0.64) ** 2))
         a, b = -2.65 - half, min(-2.65 + half, top + 0.035 * math.sin(x * 4 + t * 3))
         if b - a > 0.03:
-            s.add(box((x, (a + b) / 2, -0.25), (xs[1] - xs[0] + 0.004, b - a, 0.6)), rgb(232, 74, 62))
-            s.add(box((x, b, -0.24), (xs[1] - xs[0] + 0.004, 0.07, 0.62)), rgb(255, 168, 120))
+            s.add(box((x, (a + b) / 2, -0.25), (xs[1] - xs[0] + 0.004, b - a, 0.6)), rgb(232, 74, 62), oid=900001)
+            s.add(box((x, b, -0.24), (xs[1] - xs[0] + 0.004, 0.07, 0.62)), rgb(255, 168, 120), oid=900002)
     return s
 
 
@@ -139,14 +139,14 @@ def view(t, i, st):
     (a, da), (b, db) = VIEW[max(0, i - 1)], VIEW[i]
     k = ease(st / 0.8) if i else 1.0
     target = v3(*a) * (1 - k) + v3(*b) * k
-    dist = da * (1 - k) + db * k - 0.25 * st / max(1.0, scenes[i]["dur"])
-    sway = 0.16 * math.sin(t * 0.45)
-    eye = target + v3(math.sin(sway) * dist, 1.3, math.cos(sway) * dist)
+    dist = da * (1 - k) + db * k
+    # the camera moves only between scenes and then stays put: a creeping camera made the edges shiver
+    eye = target + v3(0, 1.3, dist)
     return eye, target
 
 
 LOOK = {"top": rgb(70, 150, 232), "low": rgb(206, 236, 255), "fog": rgb(190, 220, 240), "fog_start": 30.0}
-renderer = Renderer(ss=1.25)
+renderer = Renderer(ss=1.6)
 
 
 def frame(t):
