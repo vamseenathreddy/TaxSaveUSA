@@ -1,0 +1,29 @@
+name: stats
+
+# Manual only. Reads the channel numbers and prints them encrypted (the log is public).
+on:
+  workflow_dispatch:
+    inputs:
+      cert:
+        description: "base64 certificate to encrypt to"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth google-api-python-client
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          STATS_CERT: ${{ inputs.cert }}
+        run: python3 scripts/stats_sealed.py
