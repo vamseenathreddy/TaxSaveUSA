@@ -1,5 +1,25 @@
 # Keeping the TaxSaveUSA video queue filled
 
+## Current rule (owner, 2 Jan 2027): cutaway films only
+"Do this kind only." Every new video is a cutaway explainer like content/anim/queue/08c-debt-tank
+(scripts/cutaway.py): a 3D scene cut open (tank, pipes, ground, machine), numbers that change on it, a still camera
+inside each scene, words highlighted as spoken. The older card style and the Money Mission game are no longer made.
+content/anim/parked/ holds the old queued videos: do not post or move them back. Money topics only.
+
+Each run: if fewer than 3 videos wait, make up to 2 (always at least 1 waiting).
+1. Topic: what US viewers search for now (best financial advice, investment decision, 401k, IRA, card debt,
+   emergency fund; Jan 15 estimated tax, W-2s, April 15 IRA/HSA as the dates near). Check every figure on a primary source.
+2. content/game/<slug>/spec.json with "scenes": [{"say": ...}] and "speak", voice recorded as in step 5 below,
+   split with scripts/split_take.py, checked with scripts/check_voice.py.
+3. scripts/cutaway_<slug>.py: copy scripts/cutaway.py and build that topic's own scene. Engine: a clone of
+   mahanavi-spirituals (--engine). No creeping camera and no two faces in one plane (they shiver).
+4. Look at stills, render, and put short.mp4 plus spec.json (title, description with source and "Education only,
+   not financial advice.", tags, playlist "Money Ideas 2027", slug) in content/anim/queue/<next number>-<slug>/.
+   anim_publish.py posts short.mp4 as it is. Use libx264 crf 22 so the file stays small.
+
+## Older notes (voice steps and safety rules still apply)
+
+
 Owner (27 Dec 2026): animated Shorts like the approved first one, natural voice, investment ideas,
 how to stay safe in natural disasters, and whatever is trending in the US; "2027" in titles; a hook first;
 ask to subscribe at the end ("money ideas every day" / "ideas every day", never a number a day); post
