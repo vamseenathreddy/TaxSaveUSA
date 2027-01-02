@@ -1,0 +1,40 @@
+{
+ "slug": "401k-fee-leak",
+ "playlist": "Money Ideas 2027",
+ "title": "The 1% Fee Leak In Your 401(k) (2027)",
+ "description": "The U.S. Department of Labor's example: $25,000 left in a 401(k) for 35 years at an assumed 7% average return grows to about $227,000 if fees are 0.5% a year, but about $163,000 if fees are 1.5%. That 1% difference means 28% less. No further contributions. Returns are not guaranteed. Your plan's fee disclosure shows what you pay.\nSource: https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/401k-plan-fees.pdf\n\n#401k #retirement #investing #financialadvice #2027\n\nEducation only, not financial advice.",
+ "tags": [
+  "401k fees",
+  "401k",
+  "retirement savings",
+  "best financial advice",
+  "investment decision",
+  "money tips 2027"
+ ],
+ "speak": {
+  "401(k)": "four oh one k"
+ },
+ "scenes": [
+  {
+   "say": "Same savings, but one ends up with far less. Look at the leaks."
+  },
+  {
+   "say": "Each tank starts with $25,000, growing at 7% a year."
+  },
+  {
+   "say": "This one pays half a percent in fees. A tiny leak."
+  },
+  {
+   "say": "This one pays one and a half percent. A bigger leak."
+  },
+  {
+   "say": "After 35 years, the tiny leak leaves about $227,000."
+  },
+  {
+   "say": "The bigger leak leaves about $163,000. That's 28% less."
+  },
+  {
+   "say": "Check your 401(k) fees. Subscribe for money ideas every day."
+  }
+ ]
+}
